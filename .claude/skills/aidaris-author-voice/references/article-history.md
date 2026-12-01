@@ -4,6 +4,28 @@ All published articles, newest first.
 
 ---
 
+## December 2026 — What Is a Co-worker?
+
+**ZH title:** 同事是什麼？
+**Slug:** `what-is-a-coworker`
+**Category:** Engineering Philosophy
+**Tags:** Co-worker, Human Agent, AI & Work, Engineering Governance, Team Design
+**Read time:** 7 min
+
+**Thesis:** In an agentic network, humans are agents too — Human Agents with a specific capability set (authorization, physical action, bearing consequences, trust relationships). The least-designed moment in most AI-integrated teams is when an AI agent reaches its boundary and needs a Human Agent to act in its place. That handoff is where co-worker gets redefined: not "someone who works alongside you," but the node you depend on for what you cannot do — and the node that depends on you.
+
+**Key claims:**
+- Three structural relationships in an agentic network: Human × Human (Mission), Human × Agent (Session), Agent → Human Agent (Authorization)
+- Mission layer (Human × Human): purpose alignment, shared consequences, accountability — structurally unreplaceable by AI agents
+- Session layer (Human × Agent): Human Agent orchestrates AI; the assumption that a Human Agent will appear when AI needs one is almost never explicitly designed
+- Authorization layer (Agent → Human Agent): AI needs Human Agents to cross its own boundaries (authorization, physical action, consequence-bearing, trust relationships) — this direction of dependency is the most neglected in team design
+- Co-worker redefined: the node you can depend on for what you cannot do, and the node that depends on you — not defined by species but by mutual dependency
+- Most AI integration failures are not AI errors; they are absent Human Agents at the handoff point
+
+**Editorial notes:** December 2026 standalone article. Introduces "Human Agent" as explicit named concept. Builds on the AI-work cluster (Nov orchestration, Oct system legibility) but stands alone — no prior articles required. The three-layer structure (Mission / Session / Authorization) provides the spine and is the article's primary contribution to the reader's vocabulary.
+
+---
+
 ## November 2026 — The Person Who Uses AI Well Is Not Who You Think
 
 **ZH title:** 能用好 AI 的人，不是你以為的那種人
